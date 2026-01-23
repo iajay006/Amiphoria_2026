@@ -1,0 +1,82 @@
+@font-face {
+    font-family: font1;
+    src: url(./font/Orbitron_Bold.ttf);
+}
+
+@font-face {
+    font-family: font2;
+    src: url(./font/Orbitron_Bold.ttf);
+}
+
+@font-face {
+    font-family: font3;
+    src: url(./font/Inter-Light-BETA.otf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+#main {
+    height: 100%;
+    width: 100%;
+    background-color: lightpink;
+}
+
+#title {
+    height: 70%;
+    width: 80%;
+    background-color: #050817;
+    position: absolute;
+    left: 10%;
+    top: 15%;
+
+}
+
+
+#h1 {
+    color: white;
+    font-family: font2;
+    font-size: 200px;
+    font-weight: 100;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: .05em;
+}
+
+#h2 {
+    font-family: font2;
+    font-size: 100px;
+    text-align: center;
+    color: gold;
+    text-transform: uppercase;
+    letter-spacing: .4em;
+}
+
+#h3 {
+    font-family: font3;
+    font-size: 20px;
+    text-align: center;
+    color: gold;
+    text-transform: uppercase;
+    letter-spacing: .4em;
+    margin-top: 40px;
+}
+
+#h4 {
+    font-family: font2;
+    font-size: 20px;
+    text-align: center;
+    color: #3d8bff;
+    text-transform: uppercase;
+    letter-spacing: .2em;
+    margin-top: 20px;
+}
