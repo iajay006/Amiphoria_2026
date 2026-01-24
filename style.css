@@ -1,6 +1,6 @@
 @font-face {
     font-family: font1;
-    src: url(./font/Orbitron_Bold.ttf);
+    src: url(./font/Olivera_Demo.ttf);
 }
 
 @font-face {
@@ -28,17 +28,58 @@ body {
 #main {
     height: 100%;
     width: 100%;
-    background-color: lightpink;
+    background-color: #050817;
 }
 
-#title {
-    height: 70%;
-    width: 80%;
-    background-color: #050817;
-    position: absolute;
-    left: 10%;
-    top: 15%;
+#navbar {
+    width: 100%;
+    height: 80px;
+    padding: 0 3%;
 
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background-color: #050817;
+    border-bottom: 1px solid #232c35;
+    font-family: font2;
+    text-transform: uppercase;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+}
+
+.nav-logo img {
+    height: 70px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 75px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    letter-spacing: 1px;
+    position: relative;
+    transition: color 0.3s ease;
+    padding: 10px;
+    background-color: transparent;
+    border-radius: 5px;
+    border: 1px solid gold;
+}
+
+
+#div1 {
+    padding-top: 10%;
+    height: 100%;
+    width: 100%;
+    /* background-color: lightpink; */
 }
 
 
@@ -79,4 +120,10 @@ body {
     text-transform: uppercase;
     letter-spacing: .2em;
     margin-top: 20px;
+}
+
+#div2 {
+    height: 100%;
+    width: 100%;
+    background-color: rgb(255, 0, 149);
 }
