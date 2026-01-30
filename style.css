@@ -1,17 +1,38 @@
 @font-face {
     font-family: font1;
-    src: url(./font/Olivera_Demo.ttf);
+    src: url(./font/Inter-Light-BETA.otf);
 }
 
 @font-face {
     font-family: font2;
-    src: url(./font/Orbitron_Bold.ttf);
+    src: url(./font/Olivera_Demo.ttf);
 }
 
 @font-face {
     font-family: font3;
-    src: url(./font/Inter-Light-BETA.otf);
+    src: url(./font/Orbitron_Bold.ttf);
 }
+
+@font-face {
+    font-family: font4;
+    src: url(./font/Manrope-VariableFont_wght.woff2);
+}
+
+@font-face {
+    font-family: font5;
+    src: url(./font/NeueMachina-Light.woff2);
+}
+
+@font-face {
+    font-family: font6;
+    src: url(./font/NeueMachina-Regular.woff2);
+}
+
+@font-face {
+    font-family: font7;
+    src: url(./font/NeueMachina-Ultrabold.woff2);
+}
+
 
 * {
     margin: 0;
@@ -23,111 +44,284 @@ html,
 body {
     height: 100%;
     width: 100%;
+    background-color: black;
 }
 
-#main {
-    height: 100%;
+
+.main {
     width: 100%;
-    background-color: #050817;
+    height: auto;
+    background-image: url("./image/Background.svg");
+    background-repeat: no-repeat;
+    background-size: 130%;
+    background-position: 60% 10%;
+    filter: brightness(1.1);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
 }
 
-#navbar {
+#header {
     width: 100%;
-    height: 80px;
-    padding: 0 3%;
+    height: 150px;
+    /* background-color: black; */
 
     display: flex;
-    align-items: center;
     justify-content: space-between;
-
-    background-color: #050817;
-    border-bottom: 1px solid #232c35;
-    font-family: font2;
-    text-transform: uppercase;
-
-    position: fixed;
+    align-items: center;
+    padding: 0 50px;
+    position: absolute;
     top: 0;
-    left: 0;
-
 }
 
-.nav-logo img {
-    height: 70px;
+#nav-logo img {
+    height: 85px;
 }
 
-.nav-links {
+#logo,
+#log-in-btn {
+    height: 150px;
+    width: 300px;
+    /* background-color: #fff; */
     display: flex;
     align-items: center;
-    gap: 75px;
 }
 
-.nav-links a:hover{
-    color: #3d8bff;
+#log-in-btn {
+    justify-content: flex-end;
 }
 
-.nav-links a {
-    text-decoration: none;
-    color: white;
-    font-size: 14px;
-    letter-spacing: 1px;
-    position: relative;
-    transition: color 0.3s ease;
-    padding: 10px;
+.login-btn {
+
+    padding: 12px 22px;
     background-color: transparent;
-    border-radius: 5px;
-    border: 1px solid gold;
+    border: none;
+    border-radius: 10px;
+    text-decoration: none;
+    font-family: font4;
+    font-size: 20px;
+    font-weight: 400;
+    letter-spacing: .5px;
+    color: white;
+    cursor: pointer;
+
 }
 
 
-#div1 {
-    padding-top: 10%;
-    height: 100%;
-    width: 100%;
-    /* background-color: lightpink; */
+.login-btn:hover {
+    background-color: #E8602E;
 }
+
+#nav {
+    height: 60px;
+    width: 800px;
+    background-color: #0c0c0c;
+    border-radius: 10px;
+    border: 1px solid rgb(105, 102, 102);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+#nav a {
+    text-decoration: none;
+    font-family: font4;
+    font-size: 18px;
+    font-weight: 400;
+    letter-spacing: .5px;
+    color: white;
+}
+
+
+#nav a:hover {
+    color: #E8602E;
+}
+
 
 
 #h1 {
+    margin-top: 250px;
     color: white;
-    font-family: font2;
+    font-family: font6;
     font-size: 200px;
     font-weight: 100;
-    text-align: center;
-    text-transform: uppercase;
-    letter-spacing: .05em;
 }
 
 #h2 {
-    font-family: font2;
-    font-size: 100px;
-    text-align: center;
-    color: gold;
-    text-transform: uppercase;
-    letter-spacing: .4em;
+    color: white;
+    font-family: font6;
+    font-size: 50px;
+    font-weight: 100;
 }
 
 #h3 {
-    font-family: font3;
-    font-size: 20px;
-    text-align: center;
-    color: gold;
-    text-transform: uppercase;
-    letter-spacing: .4em;
-    margin-top: 40px;
+    color: white;
+    font-family: font6;
+    font-size: 50px;
+    font-weight: 100;
 }
 
 #h4 {
-    font-family: font2;
-    font-size: 20px;
-    text-align: center;
-    color: #3d8bff;
-    text-transform: uppercase;
-    letter-spacing: .2em;
-    margin-top: 20px;
+    color: white;
+    font-family: font4;
+    font-size: 50px;
+    font-weight: 500;
+    color: #E8602E;
+    margin-top: 10px;
+    margin-bottom: 250px;
 }
 
-#div2 {
-    height: 100%;
+
+.Jharkhand {
+    position: relative;
+    display: inline-block;
+    padding: 4px 10px;
+    font-size: 50px;
+    font-family: font5;
+    color: rgba(255, 255, 255, 0.9);
+
+    background: rgba(232, 96, 46, 0.13);
+
+    border: 1px solid #E8602E;
+
+    font-weight: 500;
+    letter-spacing: 0.02em;
+}
+
+.Jharkhand .dot {
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    background: #ffffff;
+    z-index: 2;
+}
+
+.Jharkhand .tl {
+    top: 0;
+    left: 0;
+    transform: translate(-50%, -50%);
+}
+
+.Jharkhand .tr {
+    top: 0;
+    right: 0;
+    transform: translate(50%, -50%);
+}
+
+.Jharkhand .bl {
+    bottom: 0;
+    left: 0;
+    transform: translate(-50%, 50%);
+}
+
+.Jharkhand .br {
+    bottom: 0;
+    right: 0;
+    transform: translate(50%, 50%);
+}
+
+
+
+#video {
+    width: 70%;
+    height: auto;
+    /* background-color: rgb(43, 42, 42); */
+    background: radial-gradient(rgb(43, 43, 43), rgb(58, 58, 58));
+    margin-bottom: 25px;
+    padding: 75px 30px;
+    border-radius: 25px;
+    position: relative;
+
+}
+
+#video1 {
+    width: calc(100% - 5px);
+    border-radius: 20px;
+    box-shadow: 0px 20px 50px black;
+}
+
+#left_vid_div {
+    width: 275px;
+    height: 275px;
+    /* background-color: #fff; */
+    position: absolute;
+    bottom: 15%;
+    left: 0%;
+    transform: translateX(-30%);
+}
+
+#left_vid_div img {
     width: 100%;
-    background-color: rgb(255, 0, 149);
+
+}
+
+#right_vid_div {
+    width: 275px;
+    height: 275px;
+    /* background-color: #fff; */
+    position: absolute;
+    top: 25%;
+    right: 0%;
+    transform: translateX(30%);
+}
+
+#right_vid_div img {
+    width: 100%;
+
+}
+
+#video .h5{
+    color: white;
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+    font-family: font4;
+    font-weight: 400;
+    transform: translate(-50% , -50%);
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+#div2 {
+    width: 100%;
+    height: 100%;
+    background-color: lightpink;
+}
+
+#font1 {
+    font-family: font1;
+}
+
+#font2 {
+    font-family: font2;
+}
+
+#font3 {
+    font-family: font3;
+}
+
+#font4 {
+    font-family: font4;
+}
+
+#font5 {
+    font-family: font5;
+}
+
+#font6 {
+    font-family: font6;
+}
+
+#font7 {
+    font-family: font7;
 }
