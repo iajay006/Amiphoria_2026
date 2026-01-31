@@ -45,6 +45,8 @@ body {
     height: 100%;
     width: 100%;
     background-color: black;
+    /* scroll-behavior: smooth; */
+
 }
 
 
@@ -54,7 +56,7 @@ body {
     background-image: url("./image/Background.svg");
     background-repeat: no-repeat;
     background-size: 130%;
-    background-position: 60% 10%;
+    background-position: 60%  -40%;
     filter: brightness(1.1);
     overflow: hidden;
     display: flex;
@@ -107,6 +109,7 @@ body {
     letter-spacing: .5px;
     color: white;
     cursor: pointer;
+    transition: all ease 0.2s;
 
 }
 
@@ -246,11 +249,14 @@ body {
 #left_vid_div {
     width: 275px;
     height: 275px;
-    /* background-color: #fff; */
+    /* background-color: blue; */
     position: absolute;
     bottom: 15%;
     left: 0%;
     transform: translateX(-30%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 #left_vid_div img {
@@ -261,11 +267,14 @@ body {
 #right_vid_div {
     width: 275px;
     height: 275px;
-    /* background-color: #fff; */
+    /* background-color: blue; */
     position: absolute;
     top: 25%;
     right: 0%;
     transform: translateX(30%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 #right_vid_div img {
@@ -274,15 +283,14 @@ body {
 }
 
 #video .h5{
-    color: white;
     position: absolute;
-
     top: 50%;
-    left: 50%;
+    transform: translateY(-75%);
+    color: white;
     font-family: font4;
     font-weight: 400;
-    transform: translate(-50% , -50%);
     text-align: center;
+    /* background-color: blue; */
 }
 
 
